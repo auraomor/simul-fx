@@ -1,0 +1,6 @@
+{
+  "name": "SIMUL FX",
+  "description": "Personal brand of an independent Forex trader. Trade with precision. Grow with discipline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
